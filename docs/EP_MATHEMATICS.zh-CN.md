@@ -2,6 +2,7 @@
 
 **EP-OPEN-03 · V0.1 · 2026-12-04**  
 [English](EP_MATHEMATICS.md) | [核心猜想](EP_CONJECTURE.zh-CN.md) | [哲学基础](EP_PHILOSOPHY.zh-CN.md)
+[计算证据与负结果](EP_EVIDENCE.zh-CN.md)
 
 **状态：候选数学框架 + 条件推导 + 经典数值示范。不是已验证的 EP 基本定律。**
 
