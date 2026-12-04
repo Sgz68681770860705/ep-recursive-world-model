@@ -3,6 +3,7 @@
 **EP-OPEN-01 · Version 0.1 · 2026-12-04**
 
 [简体中文](EP_CONJECTURE.zh-CN.md)
+[Philosophical and theoretical foundations](EP_PHILOSOPHY.md)
 
 ## Status and invitation
 
