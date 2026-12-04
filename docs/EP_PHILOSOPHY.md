@@ -2,6 +2,7 @@
 
 **EP-OPEN-02 · v0.1 · 2026-12-04**  
 [简体中文](EP_PHILOSOPHY.zh-CN.md) | [Core conjecture](EP_CONJECTURE.md) | [Historical foundation](FOUNDATION.md)
+[Mathematical foundations](EP_MATHEMATICS.md)
 
 > Relations form structures; structures constrain evolution; evolution reorganizes relations; new relations change future responses.
 
