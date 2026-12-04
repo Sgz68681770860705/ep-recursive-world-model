@@ -9,6 +9,8 @@
 项目进一步明确递归层级联系及状态依赖的响应机制：联系形成结构，结构改变后续联系与响应。新版总纲严格区分猜想、条件推导、模型模拟和未完成的物理检验。当前研究优先推进层级响应与有效引力，原有碰撞生成路线保留为长期基础研究。
 
 - [EP 猜想——递归层级联系与涌现物理（中文版 V0.1）](docs/EP_CONJECTURE.zh-CN.md)
+- [EP 哲学与理论基础：递归联系、空间与结构因果（中文版）](docs/EP_PHILOSOPHY.zh-CN.md)
+- [Philosophical and theoretical foundations（English）](docs/EP_PHILOSOPHY.md)
 - [EP Conjecture（English v0.1）](docs/EP_CONJECTURE.md)
 
 下文保留原有研究焦点及路线；与本次更新不同之处应视为历史研究背景。
