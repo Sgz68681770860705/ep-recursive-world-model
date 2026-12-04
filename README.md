@@ -4,6 +4,15 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+## December 2026 — EP Conjecture (EP-OPEN-01)
+
+The project now emphasizes recursive hierarchical relations and state-dependent response: structures emerge from interactions and may alter subsequent interactions. The new introductory conjecture documents distinguish assumptions, conditional derivations, model simulations and unresolved physical tests. Effective hierarchical response and gravity are the current research priority; the original collision program remains a long-term foundation.
+
+- [EP Conjecture — English, v0.1](docs/EP_CONJECTURE.md)
+- [EP 猜想 — 中文，V0.1](docs/EP_CONJECTURE.zh-CN.md)
+
+The research focus and roadmap below preserve the earlier program and should be read as historical context where they differ from the December 2026 update.
+
 > **Can a universe emerge from collisions?**
 
 EP is an open research program exploring a generative model of physical reality.
