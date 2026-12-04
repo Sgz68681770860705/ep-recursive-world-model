@@ -2,6 +2,7 @@
 
 **EP-OPEN-02 · V0.1 · 2026-12-04**  
 [English](EP_PHILOSOPHY.md) | [核心猜想](EP_CONJECTURE.zh-CN.md) | [历史研究基石](FOUNDATION.zh-CN.md)
+[数学基础](EP_MATHEMATICS.zh-CN.md)
 
 > 联系形成结构，结构约束演化，演化重新组织联系；新的联系改变未来的响应。
 
