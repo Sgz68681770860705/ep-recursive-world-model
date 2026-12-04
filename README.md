@@ -9,6 +9,8 @@
 The project now emphasizes recursive hierarchical relations and state-dependent response: structures emerge from interactions and may alter subsequent interactions. The new introductory conjecture documents distinguish assumptions, conditional derivations, model simulations and unresolved physical tests. Effective hierarchical response and gravity are the current research priority; the original collision program remains a long-term foundation.
 
 - [EP Conjecture — English, v0.1](docs/EP_CONJECTURE.md)
+- [Philosophical and theoretical foundations — English](docs/EP_PHILOSOPHY.md)
+- [EP 哲学与理论基础 — 中文](docs/EP_PHILOSOPHY.zh-CN.md)
 - [EP 猜想 — 中文，V0.1](docs/EP_CONJECTURE.zh-CN.md)
 
 The research focus and roadmap below preserve the earlier program and should be read as historical context where they differ from the December 2026 update.
