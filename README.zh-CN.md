@@ -4,6 +4,12 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+**EP V0.1.0 — 首个公开研究快照（发布准备）**
+
+[版本说明](RELEASE_NOTES.md) · [归档清单](docs/EP_RELEASE_MANIFEST.md) · [学术引用](CITATION.cff) · [开放研究课题](https://github.com/Sgz68681770860705/ep-recursive-world-model/issues)
+
+本版本为研究猜想快照，不是已验证理论。正式 GitHub Release 与 DOI 状态须独立确认。
+
 ## 2026年12月研究更新：EP 猜想（EP-OPEN-01）
 
 项目进一步明确递归层级联系及状态依赖的响应机制：联系形成结构，结构改变后续联系与响应。新版总纲严格区分猜想、条件推导、模型模拟和未完成的物理检验。当前研究优先推进层级响应与有效引力，原有碰撞生成路线保留为长期基础研究。
