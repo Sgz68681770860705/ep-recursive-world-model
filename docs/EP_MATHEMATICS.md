@@ -2,6 +2,7 @@
 
 **EP-OPEN-03 · v0.1 · 2026-12-04**  
 [简体中文](EP_MATHEMATICS.zh-CN.md) | [Core conjecture](EP_CONJECTURE.md) | [Philosophical foundations](EP_PHILOSOPHY.md)
+[Evidence and negative results](EP_EVIDENCE.md)
 
 **Status: candidate mathematical framework, conditional derivations and classical numerical illustration; not a validated fundamental EP law.**
 
