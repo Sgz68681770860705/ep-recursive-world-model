@@ -3,6 +3,7 @@
 **EP-OPEN-01 · V0.1 · 2026-12-04**
 
 [English](EP_CONJECTURE.md)
+[哲学与理论基础](EP_PHILOSOPHY.zh-CN.md)
 
 ## 研究定位与邀请
 
