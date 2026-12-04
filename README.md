@@ -11,6 +11,8 @@ The project now emphasizes recursive hierarchical relations and state-dependent 
 - [EP Conjecture — English, v0.1](docs/EP_CONJECTURE.md)
 - [Philosophical and theoretical foundations — English](docs/EP_PHILOSOPHY.md)
 - [Recursive convolution and hierarchical dynamics — English](docs/EP_MATHEMATICS.md)
+- [Computational evidence and negative results — English](docs/EP_EVIDENCE.md)
+- [计算证据与负结果 — 中文](docs/EP_EVIDENCE.zh-CN.md)
 - [递归卷积与层级动力学 — 中文](docs/EP_MATHEMATICS.zh-CN.md)
 - [EP 哲学与理论基础 — 中文](docs/EP_PHILOSOPHY.zh-CN.md)
 - [EP 猜想 — 中文，V0.1](docs/EP_CONJECTURE.zh-CN.md)
