@@ -3,6 +3,7 @@
 **V0.1 · 2026-12-04 · 首批证据索引，非完整历史审计**
 
 [English](EP_EVIDENCE.md) | [核心猜想](EP_CONJECTURE.zh-CN.md) | [数学基础](EP_MATHEMATICS.zh-CN.md)
+[开放研究课题](EP_OPEN_PROBLEMS.zh-CN.md)
 
 ## 证据纪律
 
