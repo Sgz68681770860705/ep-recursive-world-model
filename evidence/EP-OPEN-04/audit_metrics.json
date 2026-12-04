@@ -1,0 +1,121 @@
+{
+  "audit_date": "2026-12-04",
+  "scope": "Local reruns and archive extraction; not independent third-party validation",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "open03": {
+    "git_blob": "76bf33abd708259c84234131cf9987e2a665b7d6",
+    "rerun_matches_published": true,
+    "values": [
+      {
+        "v": 0.25,
+        "link": 0.03345062088043571,
+        "stiffness": 0.03343815000449831,
+        "relative_coordinate_difference": 0.012717974107949644,
+        "energy_drift": 1.1102230246251565e-16,
+        "step_difference": 2.7755575615628914e-16
+      },
+      {
+        "v": 1,
+        "link": 0.5187444347794996,
+        "stiffness": 0.4767303824849474,
+        "relative_coordinate_difference": 0.7961336184833094,
+        "energy_drift": 2.886579864025407e-15,
+        "step_difference": 2.3227947343329447e-15
+      }
+    ]
+  },
+  "u02": {
+    "rerun_summary_matches_mounted_archive": true,
+    "reference_energy": 0,
+    "initial_energy": 0.5,
+    "final_energy": 0.4999999999615612,
+    "final_translation": 0.4975354587585122,
+    "final_internal_kinetic": 0.0006888607650928737,
+    "final_internal_potential": 0.0017756804379560954,
+    "final_contact": 0,
+    "max_energy_drift": 3.8438863203538176e-11,
+    "max_momentum_drift": 6.661338147750939e-16,
+    "reference_is_not_S_minus_1": true
+  },
+  "historical_excerpts": {
+    "collision_reduction": {
+      "source": "ep_dyn_next_results.csv",
+      "rows": 2520,
+      "selection": "minimum worst training score over v=0.3,0.9, budget 4; report scores at 0.2,0.6,1.2",
+      "cases": [
+        {
+          "power": 1,
+          "kind": "single",
+          "modes": "234",
+          "score": [
+            0.0677259645125556,
+            0.0677496819859855,
+            0.0677484699880308
+          ]
+        },
+        {
+          "power": 1.5,
+          "kind": "single",
+          "modes": "123",
+          "score": [
+            0.0032219449323984,
+            0.0788942208063478,
+            0.8121455305030425
+          ]
+        },
+        {
+          "power": 1.5,
+          "kind": "hybrid",
+          "modes": "234",
+          "score": [
+            0.0190383311055593,
+            0.0393151934265254,
+            0.2165971619902299
+          ]
+        }
+      ]
+    },
+    "visibility": {
+      "source": "ep_visibility_summary.csv",
+      "step": 0.0025,
+      "cases": [
+        {
+          "name": "center",
+          "rank": 2,
+          "max_dq": 1.1102230246251565e-15
+        },
+        {
+          "name": "leaf",
+          "rank": 3,
+          "max_dq": 0.7963651142518858
+        },
+        {
+          "name": "one_edge",
+          "rank": 3,
+          "max_dq": 0.022459599683864406
+        },
+        {
+          "name": "all_distinct",
+          "rank": 4,
+          "max_dq": 0.021143887743372725
+        }
+      ]
+    },
+    "pairwise": {
+      "source": "ep_homology_01a_03_pairwise_summary.json",
+      "metric": "all-state normalized RMSE using training force RMS",
+      "alpha0": {
+        "M0": 0.037487063928414124,
+        "M1_learned": 0.039368432903195055
+      },
+      "alpha05": {
+        "M0": 0.30395855050734827,
+        "M1_learned": 0.04287678180780237
+      },
+      "warning": "Exploratory; test set was consulted during model/feature iteration, not an untouched blind holdout. Oracle is not independent prediction. No multibody blind test."
+    }
+  }
+}
