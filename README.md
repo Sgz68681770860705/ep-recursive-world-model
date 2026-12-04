@@ -4,6 +4,12 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+**EP v0.1.0 — public research snapshot (release preparation)**
+
+[Release notes](RELEASE_NOTES.md) · [Version inventory](docs/EP_RELEASE_MANIFEST.md) · [Citation metadata](CITATION.cff) · [Open research issues](https://github.com/Sgz68681770860705/ep-recursive-world-model/issues)
+
+This is a conjectural research snapshot, not a validated theory. GitHub Release and DOI status must be verified separately.
+
 ## December 2026 — EP Conjecture (EP-OPEN-01)
 
 The project now emphasizes recursive hierarchical relations and state-dependent response: structures emerge from interactions and may alter subsequent interactions. The new introductory conjecture documents distinguish assumptions, conditional derivations, model simulations and unresolved physical tests. Effective hierarchical response and gravity are the current research priority; the original collision program remains a long-term foundation.
