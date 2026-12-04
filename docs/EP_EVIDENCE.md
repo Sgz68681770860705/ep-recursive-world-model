@@ -3,6 +3,7 @@
 **V0.1 · 2026-12-04 · Initial evidence inventory, not a complete historical audit**
 
 [中文](EP_EVIDENCE.zh-CN.md) | [Conjecture](EP_CONJECTURE.md) | [Mathematics](EP_MATHEMATICS.md)
+[Open research problems](EP_OPEN_PROBLEMS.md)
 
 ## Evidence policy
 
