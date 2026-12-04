@@ -10,6 +10,8 @@
 
 - [EP 猜想——递归层级联系与涌现物理（中文版 V0.1）](docs/EP_CONJECTURE.zh-CN.md)
 - [EP 哲学与理论基础：递归联系、空间与结构因果（中文版）](docs/EP_PHILOSOPHY.zh-CN.md)
+- [EP 递归卷积与层级动力学（中文版）](docs/EP_MATHEMATICS.zh-CN.md)
+- [Recursive convolution and hierarchical dynamics（English）](docs/EP_MATHEMATICS.md)
 - [Philosophical and theoretical foundations（English）](docs/EP_PHILOSOPHY.md)
 - [EP Conjecture（English v0.1）](docs/EP_CONJECTURE.md)
 
