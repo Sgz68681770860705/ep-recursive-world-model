@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version and exact commit used. This is an exploratory research program, not a validated physical theory."
+title: "EP Conjecture: Recursive Hierarchical Relations and Emergent Physics"
+authors:
+  - name: "EP Research Project (Sgz68681770860705)"
+version: "0.1.0"
+type: software
+repository-code: "https://github.com/Sgz68681770860705/ep-recursive-world-model"
+url: "https://github.com/Sgz68681770860705/ep-recursive-world-model"
+license: Apache-2.0
+abstract: "An open conjectural research program on recursive hierarchical relations, structure-dependent response, emergent geometry and effective physics, including conditional derivations, illustrative simulations, negative results and open research problems."
+keywords:
+  - hierarchical dynamics
+  - recursive relations
+  - memory kernels
+  - emergent physics
+  - reproducibility
